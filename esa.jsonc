@@ -1,0 +1,8 @@
+{
+  "name": "beixin-configurator",
+  "installCommand": "",
+  "buildCommand": "",
+  "assets": {
+    "directory": "./"
+  }
+}
